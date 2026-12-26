@@ -1,0 +1,35 @@
+# Private: logins, keys and local settings
+.env
+.env.*
+*.key
+*.pem
+*login*.txt
+*credentials*
+*token*
+
+# Downloaded and generated data
+cache/
+data/
+outputs/
+
+# Pictures, wherever they are saved
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.gif
+*.webp
+*.pdf
+
+# Virtual environments
+.venv/
+venv/
+
+# Python, Jupyter and editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
